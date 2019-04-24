@@ -13,4 +13,5 @@ The home page of my mobile application.
 * [Gallery](https://github.com/G00362383/G00362383/wiki/Gallery)
 * [Tips](https://github.com/G00362383/G00362383/wiki/Tips)
 * [Weather](https://github.com/G00362383/G00362383/wiki/Weather)
+  * [Weather](https://github.com/G00362383/G00362383/wiki/Weather)
 * [Saved Coordinates](https://github.com/G00362383/G00362383/wiki/Saved-Coordinates)
