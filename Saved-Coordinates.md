@@ -1,6 +1,10 @@
 ### **Saved Coordinates**
 
-This page displays the details that is saved to the phones hardware.
+The details that are saved to the phones hardware:
+
+* Current Latitude in degrees, minutes and seconds
+* Current Longitude in degrees, minutes and seconds
+
 ***
 ![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/savedcoordinates.PNG)
 ***
