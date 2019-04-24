@@ -1,6 +1,9 @@
 ### **Weather Page**
 
-
+* Displays the current weather - location, temperature and description of the weather
+* Current Latitude in degrees, minutes and seconds
+* Current Longitude in degrees, minutes and seconds
+* Sunrise and Sunset times
 ***
 ![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/weatherpage.PNG)
 ***
