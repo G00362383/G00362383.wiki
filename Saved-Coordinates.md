@@ -1,4 +1,7 @@
+### **Saved Coordinates**
 
+This page displays the details that is saved to the phones hardware.
+***
 ![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/savedcoordinates.PNG)
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
