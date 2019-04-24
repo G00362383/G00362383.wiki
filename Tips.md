@@ -1,6 +1,6 @@
 ### **# Tips Page**
 
-
+This page is the main source for survival tips and information. It consists of nine links to information on water sources, building shelter, making fire, kit needed to survive, how to plan ahead and be prepared, food, medical, tools needed and water crossing. Each one of these pages consist of everything that you need to know in order to survive in any situation.
 ***
 ![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/tipspage.PNG)
 
