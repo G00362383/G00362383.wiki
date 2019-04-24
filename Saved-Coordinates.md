@@ -1,7 +1,7 @@
 ***
-* [Home](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Home)
-* [About](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Installation)
-* [Gallery](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage)
-* [Tips](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-* [Weather](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
-* [Saved Coordinates](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
+* [Home](https://github.com/G00362383/G00362383/wiki/Home)
+* [About](https://github.com/G00362383/G00362383/wiki/About)
+* [Gallery](https://github.com/G00362383/G00362383/wiki/Gallery)
+* [Tips](https://github.com/G00362383/G00362383/wiki/Tips)
+* [Weather](https://github.com/G00362383/G00362383/wiki/Weather)
+* [Saved Coordinates](https://github.com/G00362383/G00362383/wiki/Saved-Coordinates)
