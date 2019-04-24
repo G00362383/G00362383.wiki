@@ -1,3 +1,10 @@
+### **Weather Page**
+
+
+***
+![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/weatherpage.PNG)
+***
+![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/saveddetails.PNG)
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
 * [About](https://github.com/G00362383/G00362383/wiki/About)
