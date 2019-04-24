@@ -1,4 +1,4 @@
-**# About Page**
+### **About Page**
 
 Small description about Conor Nixon the survival expert and what this mobile application is all about.
 ***
