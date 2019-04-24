@@ -4,6 +4,9 @@ Survival is a mobile application about Conor Nixon, the survival expert. The app
 basic skills that we will need to learn in order to survive. The app has essential survival information, including tips on finding a water source, shelter, fire, kit needed, planning ahead, food, medical and tools needed to survive. Another feature contained in the application is the current weather at your location. It also features the Latitude, longitude in degrees, mins and seconds to help you survive while using a map. The application also saves your last known Latitude, longitude in degrees, mins and seconds to your phone.
 
 ***
+![Hello](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/homepage.PNG)
+
+***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
 * [About](https://github.com/G00362383/G00362383/wiki/About)
 * [Gallery](https://github.com/G00362383/G00362383/wiki/Gallery)
