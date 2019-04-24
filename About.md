@@ -1,5 +1,8 @@
-About
+**# About Page**
 
+Small description about Conor Nixon the survival expert and what this mobile application is all about.
+***
+![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/aboutpage.PNG)
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
 * [About](https://github.com/G00362383/G00362383/wiki/About)
