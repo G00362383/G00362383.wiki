@@ -1,4 +1,4 @@
-**# Gallery Page**
+### **Gallery Page**
 
 The Gallery page consists of images of Conor Nixon in action and a short description of each image.
 ***
