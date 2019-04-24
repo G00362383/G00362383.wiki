@@ -7,6 +7,8 @@
 ***
 ![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/weatherpage.PNG)
 ***
+When the save button is clicked in the weather page, it navigates to the saved details page. This page displays the details that is saved to the phones hardware.
+
 ![](https://github.com/G00362383/G00362383/blob/master/src/assets/imgs/saveddetails.PNG)
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
