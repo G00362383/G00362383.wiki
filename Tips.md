@@ -25,4 +25,3 @@ This page is the main source for survival tips and information. It consists of n
 * [Tips](https://github.com/G00362383/G00362383/wiki/Tips)
 * [Weather](https://github.com/G00362383/G00362383/wiki/Weather)
 * [Saved Coordinates](https://github.com/G00362383/G00362383/wiki/Saved-Coordinates)
-* [Additional Information](https://github.com/G00362383/G00362383/wiki/Additional-Information)
